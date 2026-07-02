@@ -1,0 +1,5 @@
+このフォルダに検証用のPDFを置いてください。
+
+例:
+- ruled_table.pdf
+- text_based_table.pdf
